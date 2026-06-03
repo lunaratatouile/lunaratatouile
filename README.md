@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm a teenager passionate about programming and I love physics and math.<br>I'm currently working on small physical simulation projects.<br>I'm a furry and a femboy.
+I'm a teenager passionate about programming and I love physics and math.<br>I'm currently working on small physical simulation projects.<br>I am also a furry :3
 
 
 ## 🌐 Socials:
